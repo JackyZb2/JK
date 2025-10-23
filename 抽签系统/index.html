@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>JK团伙团播抽签系统</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f9f9f9;
+      text-align: center;
+      padding: 60px;
+    }
+    h1 {
+      font-size: 2.5em;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1em;
+      color: #666;
+      margin-bottom: 40px;
+    }
+    .team-button {
+      display: inline-block;
+      margin: 10px;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 1em;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>JK团伙团播抽签系统</h1>
+  <p>点击团队名开始抽签</p>
+
+  <div class="team-button"><button onclick="goToTeam('fly')">热爱fly</button></div>
+  <div class="team-button"><button onclick="goToTeam('act')">热爱act</button></div>
+  <div class="team-button"><button onclick="goToTeam('r')">热爱R</button></div>
+  <div class="team-button"><button onclick="goToTeam('018')">热爱018</button></div>
+  <div class="team-button"><button onclick="goToTeam('027')">热爱027</button></div>
+  <div class="team-button"><button onclick="goToTeam('rbt')">热爱rbt</button></div>
+  <div class="team-button"><button onclick="goToTeam('x')">热爱X</button></div>
+  <div class="team-button"><button onclick="goToTeam('101')">热爱101</button></div>
+  <div class="team-button"><button onclick="goToTeam('vct')">热爱vct</button></div>
+  <div class="team-button"><button onclick="goToTeam('qingchun')">青春有你</button></div>
+  <div class="team-button"><button onclick="goToTeam('huangcheng')">皇城</button></div>
+
+  <script>
+    function goToTeam(teamName) {
+      window.location.href = `${teamName}.html`;
+    }
+  </script>
+</body>
+</html>
